@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.expo-export-check/
+.expo-start.log
+.expo-start.err.log
+expo-qr.png
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store

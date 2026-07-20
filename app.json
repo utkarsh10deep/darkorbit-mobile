@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "dark orbit",
+    "slug": "darkorbit-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "darkorbit",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.darkorbit.mobile"
+    },
+    "android": {
+      "package": "com.darkorbit.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0712"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      "expo-notifications"
+    ]
+  }
+}
